@@ -1,0 +1,57 @@
+name: API spec
+
+# Compares docs/KQM-v1.json with the online Kaseya Quote Manager OpenAPI spec every week.
+# When they differ the latest spec is downloaded, the public functions are regenerated, & a pull request is opened.
+
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+
+  compare:
+    name: Compare the local spec with the online spec
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Compare the specs
+        id: compare
+        run: |
+          $Result = ./build/Compare-KQMSpec.ps1 -WarningAction SilentlyContinue
+          Add-Content -Path $env:GITHUB_OUTPUT -Value "different=$($Result.IsDifferent.ToString().ToLower())"
+
+      - name: Download the latest spec & regenerate the module functions
+        if: steps.compare.outputs.different == 'true'
+        run: |
+          ./build/Get-KQMSpec.ps1
+          ./build/New-PublicFunctions.ps1
+
+      - name: Open a pull request
+        if: steps.compare.outputs.different == 'true'
+        uses: peter-evans/create-pull-request@v8
+        with:
+          branch: api-spec-update
+          commit-message: 'chore: update the KQM OpenAPI spec'
+          title: 'Update the KQM OpenAPI spec'
+          body: |
+            The online Kaseya Quote Manager OpenAPI spec differs from `docs/KQM-v1.json`.
+
+            This pull request was created by the `API spec` workflow. It contains the latest spec
+            (`build/Get-KQMSpec.ps1`) & the regenerated public functions (`build/New-PublicFunctions.ps1`).
+            Review the new or changed endpoints, update the tests & README when needed, & bump the module version.
+          add-paths: |
+            docs/KQM-*.json
+            docs/endpoints.csv
+            Celerium.KQM

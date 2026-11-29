@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Project documentation
+    url: https://celerium.github.io/Celerium.KQM/
+    about: Browse the project's guides and reference documentation
+  - name: Vendor documentation
+    url: https://api.kaseyaquotemanager.com/docs/index.html
+    about: Browse the vendor's API documentation
+  - name: Website
+    url: https://celerium.org
+    about: Check my website
