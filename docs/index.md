@@ -270,8 +270,6 @@ All parameters & variables in this repository use PascalCase.
 
 **Generator notes:** `New-PublicFunctions.ps1` never deletes anything, public function files that are no longer generated are moved to `build/Archive/<date>` (ignored by git). The output is identical on every run & platform (ordinal sorting, LF line endings, UTF-8 without BOM), the CI workflow fails when the committed files differ from the generated files.
 
-**Changes in 1.1.0:** no breaking changes to the module. The spec scripts were renamed to `build/Get-KQMSpec.ps1` & `build/Compare-KQMSpec.ps1` (previously `Get-KQMApiSpec.ps1` & `Compare-KQMApiSpec.ps1`) to match the other Celerium modules, the documentation is built with Microsoft.PowerShell.PlatyPS, & the built module includes the OpenAPI spec.
-
 **Keeping the spec current:** the [api-spec workflow](https://github.com/Celerium/Celerium.KQM/blob/main/.github/workflows/api-spec.yml) checks every week that `docs/KQM-v1.json` still matches the online spec and opens or refreshes an issue or pull request when it does not. To update by hand:
 
 ```posh

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<helpItems xmlns:command="http://schemas.microsoft.com/maml/dev/command/2004/10" xmlns:dev="http://schemas.microsoft.com/maml/dev/2004/10" xmlns:maml="http://schemas.microsoft.com/maml/2004/10" schema="maml" xmlns="http://msh">
+<helpItems xmlns:maml="http://schemas.microsoft.com/maml/2004/10" xmlns:command="http://schemas.microsoft.com/maml/dev/command/2004/10" xmlns:dev="http://schemas.microsoft.com/maml/dev/2004/10" schema="maml" xmlns="http://msh">
   <command:command>
     <command:details>
       <command:name>Add-KQMAPIKey</command:name>
@@ -21,7 +21,7 @@ account menu in the top right (Developer API)</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Add-KQMAPIKey</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ApiKey</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -32,7 +32,7 @@ account menu in the top right (Developer API)</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Add-KQMAPIKey</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ApiKeySecureString</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">securestring</command:parameterValue>
@@ -43,7 +43,7 @@ account menu in the top right (Developer API)</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="true (ByValue)" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="true (ByValue)" position="Named" aliases="none">
         <maml:name>ApiKey</maml:name>
         <maml:description>
           <maml:para>Plain text API key</maml:para>
@@ -55,7 +55,7 @@ will be stored as a SecureString</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ApiKeySecureString</maml:name>
         <maml:description>
           <maml:para>Input a SecureString object containing the API key</maml:para>
@@ -165,7 +165,7 @@ imported, only use this cmdlet to change it</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Add-KQMBaseURI</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>BaseUri</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -176,7 +176,7 @@ imported, only use this cmdlet to change it</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="true (ByValue)" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="true (ByValue)" position="0" aliases="none">
         <maml:name>BaseUri</maml:name>
         <maml:description>
           <maml:para>Sets the base URI for the KQM API connection</maml:para>
@@ -281,7 +281,7 @@ Conversion rules:
     <command:syntax>
       <command:syntaxItem>
         <maml:name>ConvertTo-KQMQueryString</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>UriFilter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable</command:parameterValue>
@@ -292,7 +292,7 @@ Conversion rules:
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="true (ByValue)" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="true (ByValue)" position="0" aliases="none">
         <maml:name>UriFilter</maml:name>
         <maml:description>
           <maml:para>Hashtable of query string parameters</maml:para>
@@ -378,7 +378,7 @@ KQM_API_KEY environment variables or a secret store instead</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Export-KQMModuleSettings</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>KQMConfigPath</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -386,7 +386,7 @@ KQM_API_KEY environment variables or a secret store instead</maml:para>
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>KQMConfigFile</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -397,7 +397,7 @@ KQM_API_KEY environment variables or a secret store instead</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>KQMConfigFile</maml:name>
         <maml:description>
           <maml:para>Define the name of the KQM configuration file</maml:para>
@@ -409,7 +409,7 @@ KQM_API_KEY environment variables or a secret store instead</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>KQMConfigPath</maml:name>
         <maml:description>
           <maml:para>Define the location to store the KQM configuration file</maml:para>
@@ -488,7 +488,7 @@ By default the key is returned as a SecureString</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMAPIKey</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AsPlainText</maml:name>
           <maml:description />
           <dev:type>
@@ -498,7 +498,7 @@ By default the key is returned as a SecureString</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AsPlainText</maml:name>
         <maml:description>
           <maml:para>Decrypt and return the API key in plain text</maml:para>
@@ -568,7 +568,7 @@ the global variable</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMBaseURI</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AndApiUri</maml:name>
           <maml:description />
           <dev:type>
@@ -578,7 +578,7 @@ the global variable</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AndApiUri</maml:name>
         <maml:description>
           <maml:para>Also include the default API path (/v1)</maml:para>
@@ -653,7 +653,7 @@ Gets a Brand object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMBrand</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -661,7 +661,7 @@ Gets a Brand object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -669,7 +669,7 @@ Gets a Brand object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -677,7 +677,7 @@ Gets a Brand object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -687,7 +687,7 @@ Gets a Brand object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMBrand</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -698,7 +698,7 @@ Gets a Brand object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -710,7 +710,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the brand to get</maml:para>
@@ -720,7 +720,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -731,7 +731,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -742,7 +742,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -858,7 +858,7 @@ Gets a Category object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMCategory</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -869,7 +869,7 @@ Gets a Category object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the category to get</maml:para>
@@ -956,7 +956,7 @@ Gets a Contact object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMContact</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>CustomerId</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -964,7 +964,7 @@ Gets a Contact object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -972,7 +972,7 @@ Gets a Contact object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -980,7 +980,7 @@ Gets a Contact object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -988,7 +988,7 @@ Gets a Contact object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -998,7 +998,7 @@ Gets a Contact object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMContact</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1009,7 +1009,7 @@ Gets a Contact object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -1021,7 +1021,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>CustomerId</maml:name>
         <maml:description>
           <maml:para>Returns only the items that belong to the defined customer id</maml:para>
@@ -1031,7 +1031,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the contact to get</maml:para>
@@ -1041,7 +1041,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -1052,7 +1052,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -1063,7 +1063,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -1176,7 +1176,7 @@ Gets a Customer object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMCustomer</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -1184,7 +1184,7 @@ Gets a Customer object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1192,7 +1192,7 @@ Gets a Customer object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1200,7 +1200,7 @@ Gets a Customer object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -1210,7 +1210,7 @@ Gets a Customer object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMCustomer</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1221,7 +1221,7 @@ Gets a Customer object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -1233,7 +1233,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the customer to get</maml:para>
@@ -1243,7 +1243,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -1254,7 +1254,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -1265,7 +1265,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -1378,7 +1378,7 @@ Gets a CustomerAddress object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMCustomerAddress</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>CustomerId</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1386,7 +1386,7 @@ Gets a CustomerAddress object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -1394,7 +1394,7 @@ Gets a CustomerAddress object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1402,7 +1402,7 @@ Gets a CustomerAddress object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1410,7 +1410,7 @@ Gets a CustomerAddress object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -1420,7 +1420,7 @@ Gets a CustomerAddress object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMCustomerAddress</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1431,7 +1431,7 @@ Gets a CustomerAddress object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -1443,7 +1443,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>CustomerId</maml:name>
         <maml:description>
           <maml:para>Returns only the items that belong to the defined customer id</maml:para>
@@ -1453,7 +1453,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the customer address to get</maml:para>
@@ -1463,7 +1463,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -1474,7 +1474,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -1485,7 +1485,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -1598,7 +1598,7 @@ Gets an Employee object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMEmployee</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1606,7 +1606,7 @@ Gets an Employee object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1614,7 +1614,7 @@ Gets an Employee object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -1624,7 +1624,7 @@ Gets an Employee object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMEmployee</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1635,7 +1635,7 @@ Gets an Employee object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -1647,7 +1647,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the employee to get</maml:para>
@@ -1657,7 +1657,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -1668,7 +1668,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -1779,7 +1779,7 @@ By default the configuration file is stored in the following location:
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMModuleSettings</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>KQMConfigPath</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1787,7 +1787,7 @@ By default the configuration file is stored in the following location:
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>KQMConfigFile</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1795,7 +1795,7 @@ By default the configuration file is stored in the following location:
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>OpenConfigFile</maml:name>
           <maml:description />
           <dev:type>
@@ -1805,7 +1805,7 @@ By default the configuration file is stored in the following location:
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>KQMConfigFile</maml:name>
         <maml:description>
           <maml:para>Define the name of the KQM configuration file</maml:para>
@@ -1817,7 +1817,7 @@ By default the configuration file is stored in the following location:
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>KQMConfigPath</maml:name>
         <maml:description>
           <maml:para>Define the location to store the KQM configuration file</maml:para>
@@ -1829,7 +1829,7 @@ By default the configuration file is stored in the following location:
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>OpenConfigFile</maml:name>
         <maml:description>
           <maml:para>Opens the KQM configuration file</maml:para>
@@ -1911,7 +1911,7 @@ Gets a Product object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMProduct</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ManufacturerPartNumber</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1919,7 +1919,7 @@ Gets a Product object.</maml:para>
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -1927,7 +1927,7 @@ Gets a Product object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1935,7 +1935,7 @@ Gets a Product object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1943,7 +1943,7 @@ Gets a Product object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -1953,7 +1953,7 @@ Gets a Product object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMProduct</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -1964,7 +1964,7 @@ Gets a Product object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -1976,7 +1976,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the product to get</maml:para>
@@ -1986,7 +1986,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ManufacturerPartNumber</maml:name>
         <maml:description>
           <maml:para>Returns only the items that match the defined manufacturer part number</maml:para>
@@ -1996,7 +1996,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -2007,7 +2007,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -2018,7 +2018,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -2127,7 +2127,7 @@ Gets a list of ProductImage objects with optional filtering for only those produ
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMProductImage</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2135,7 +2135,7 @@ Gets a list of ProductImage objects with optional filtering for only those produ
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2143,7 +2143,7 @@ Gets a list of ProductImage objects with optional filtering for only those produ
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
           <maml:name>ProductId</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2151,7 +2151,7 @@ Gets a list of ProductImage objects with optional filtering for only those produ
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -2161,7 +2161,7 @@ Gets a list of ProductImage objects with optional filtering for only those produ
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -2173,7 +2173,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -2184,7 +2184,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -2196,7 +2196,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
         <maml:name>ProductId</maml:name>
         <maml:description>
           <maml:para>Returns only the items that belong to the defined product id</maml:para>
@@ -2285,7 +2285,7 @@ Gets a ProductSuplier object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMProductSupplier</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -2293,7 +2293,7 @@ Gets a ProductSuplier object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2301,7 +2301,7 @@ Gets a ProductSuplier object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2309,7 +2309,7 @@ Gets a ProductSuplier object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ProductId</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2317,7 +2317,7 @@ Gets a ProductSuplier object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -2327,7 +2327,7 @@ Gets a ProductSuplier object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMProductSupplier</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2338,7 +2338,7 @@ Gets a ProductSuplier object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -2350,7 +2350,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the product supplier to get</maml:para>
@@ -2360,7 +2360,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -2371,7 +2371,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -2382,7 +2382,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -2394,7 +2394,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ProductId</maml:name>
         <maml:description>
           <maml:para>Returns only the items that belong to the defined product id</maml:para>
@@ -2505,7 +2505,7 @@ Gets a PurchaseOrder object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMPurchaseOrder</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -2513,7 +2513,7 @@ Gets a PurchaseOrder object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>OrderNumber</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2521,7 +2521,7 @@ Gets a PurchaseOrder object.</maml:para>
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2529,7 +2529,7 @@ Gets a PurchaseOrder object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2537,7 +2537,7 @@ Gets a PurchaseOrder object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -2547,7 +2547,7 @@ Gets a PurchaseOrder object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMPurchaseOrder</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2558,7 +2558,7 @@ Gets a PurchaseOrder object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -2570,7 +2570,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the purchase order to get</maml:para>
@@ -2580,7 +2580,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -2591,7 +2591,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>OrderNumber</maml:name>
         <maml:description>
           <maml:para>Returns only the items that match the defined order number</maml:para>
@@ -2601,7 +2601,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -2612,7 +2612,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -2725,7 +2725,7 @@ Gets a PurchaseOrderCost object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMPurchaseOrderCost</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -2733,7 +2733,7 @@ Gets a PurchaseOrderCost object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2741,7 +2741,7 @@ Gets a PurchaseOrderCost object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2749,7 +2749,7 @@ Gets a PurchaseOrderCost object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PurchaseOrderId</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2757,7 +2757,7 @@ Gets a PurchaseOrderCost object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -2767,7 +2767,7 @@ Gets a PurchaseOrderCost object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMPurchaseOrderCost</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2778,7 +2778,7 @@ Gets a PurchaseOrderCost object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -2790,7 +2790,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the purchase order cost to get</maml:para>
@@ -2800,7 +2800,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -2811,7 +2811,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -2822,7 +2822,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -2834,7 +2834,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PurchaseOrderId</maml:name>
         <maml:description>
           <maml:para>Returns only the items that belong to the defined purchase order id</maml:para>
@@ -2945,7 +2945,7 @@ Gets a PurchaseOrderLine object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMPurchaseOrderLine</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -2953,7 +2953,7 @@ Gets a PurchaseOrderLine object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2961,7 +2961,7 @@ Gets a PurchaseOrderLine object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2969,7 +2969,7 @@ Gets a PurchaseOrderLine object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PurchaseOrderId</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2977,7 +2977,7 @@ Gets a PurchaseOrderLine object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -2987,7 +2987,7 @@ Gets a PurchaseOrderLine object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMPurchaseOrderLine</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -2998,7 +2998,7 @@ Gets a PurchaseOrderLine object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -3010,7 +3010,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the purchase order line to get</maml:para>
@@ -3020,7 +3020,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -3031,7 +3031,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -3042,7 +3042,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -3054,7 +3054,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PurchaseOrderId</maml:name>
         <maml:description>
           <maml:para>Returns only the items that belong to the defined purchase order id</maml:para>
@@ -3165,7 +3165,7 @@ Gets a Quote object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMQuote</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -3173,7 +3173,7 @@ Gets a Quote object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3181,7 +3181,7 @@ Gets a Quote object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3189,7 +3189,7 @@ Gets a Quote object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>QuoteNumber</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -3197,7 +3197,7 @@ Gets a Quote object.</maml:para>
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -3207,7 +3207,7 @@ Gets a Quote object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMQuote</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3218,7 +3218,7 @@ Gets a Quote object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -3230,7 +3230,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the quote to get</maml:para>
@@ -3240,7 +3240,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -3251,7 +3251,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -3262,7 +3262,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -3274,7 +3274,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>QuoteNumber</maml:name>
         <maml:description>
           <maml:para>Returns only the items that match the defined quote number</maml:para>
@@ -3385,7 +3385,7 @@ Gets a QuoteLine object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMQuoteLine</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3393,7 +3393,7 @@ Gets a QuoteLine object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3401,7 +3401,7 @@ Gets a QuoteLine object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>QuoteSectionId</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3409,7 +3409,7 @@ Gets a QuoteLine object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -3419,7 +3419,7 @@ Gets a QuoteLine object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMQuoteLine</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3430,7 +3430,7 @@ Gets a QuoteLine object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -3442,7 +3442,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the quote line to get</maml:para>
@@ -3452,7 +3452,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -3463,7 +3463,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -3475,7 +3475,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>QuoteSectionId</maml:name>
         <maml:description>
           <maml:para>Returns only the items that belong to the defined quote section id</maml:para>
@@ -3586,7 +3586,7 @@ Gets a QuoteSection object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMQuoteSection</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3594,7 +3594,7 @@ Gets a QuoteSection object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3602,7 +3602,7 @@ Gets a QuoteSection object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>QuoteId</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3610,7 +3610,7 @@ Gets a QuoteSection object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -3620,7 +3620,7 @@ Gets a QuoteSection object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMQuoteSection</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3631,7 +3631,7 @@ Gets a QuoteSection object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -3643,7 +3643,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the quote section to get</maml:para>
@@ -3653,7 +3653,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -3664,7 +3664,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -3676,7 +3676,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>QuoteId</maml:name>
         <maml:description>
           <maml:para>Returns only the items that belong to the defined quote id</maml:para>
@@ -3787,7 +3787,7 @@ Gets a SalesOrder object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMSalesOrder</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -3795,7 +3795,7 @@ Gets a SalesOrder object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>OrderNumber</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -3803,7 +3803,7 @@ Gets a SalesOrder object.</maml:para>
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3811,7 +3811,7 @@ Gets a SalesOrder object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3819,7 +3819,7 @@ Gets a SalesOrder object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -3829,7 +3829,7 @@ Gets a SalesOrder object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMSalesOrder</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -3840,7 +3840,7 @@ Gets a SalesOrder object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -3852,7 +3852,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the sales order to get</maml:para>
@@ -3862,7 +3862,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -3873,7 +3873,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>OrderNumber</maml:name>
         <maml:description>
           <maml:para>Returns only the items that match the defined order number</maml:para>
@@ -3883,7 +3883,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -3894,7 +3894,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -4007,7 +4007,7 @@ Gets a SalesOrderLine object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMSalesOrderLine</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -4015,7 +4015,7 @@ Gets a SalesOrderLine object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4023,7 +4023,7 @@ Gets a SalesOrderLine object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4031,7 +4031,7 @@ Gets a SalesOrderLine object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SalesOrderId</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4039,7 +4039,7 @@ Gets a SalesOrderLine object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -4049,7 +4049,7 @@ Gets a SalesOrderLine object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMSalesOrderLine</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4060,7 +4060,7 @@ Gets a SalesOrderLine object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -4072,7 +4072,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the sales order line to get</maml:para>
@@ -4082,7 +4082,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -4093,7 +4093,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -4104,7 +4104,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -4116,7 +4116,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>SalesOrderId</maml:name>
         <maml:description>
           <maml:para>Returns only the items that belong to the defined sales order id</maml:para>
@@ -4227,7 +4227,7 @@ Gets a SalesOrderPayment object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMSalesOrderPayment</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -4235,7 +4235,7 @@ Gets a SalesOrderPayment object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4243,7 +4243,7 @@ Gets a SalesOrderPayment object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4251,7 +4251,7 @@ Gets a SalesOrderPayment object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SalesOrderId</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4259,7 +4259,7 @@ Gets a SalesOrderPayment object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -4269,7 +4269,7 @@ Gets a SalesOrderPayment object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMSalesOrderPayment</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4280,7 +4280,7 @@ Gets a SalesOrderPayment object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -4292,7 +4292,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the sales order payment to get</maml:para>
@@ -4302,7 +4302,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -4313,7 +4313,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -4324,7 +4324,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -4336,7 +4336,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>SalesOrderId</maml:name>
         <maml:description>
           <maml:para>Returns only the items that belong to the defined sales order id</maml:para>
@@ -4447,7 +4447,7 @@ Get a Supplier object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMSupplier</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -4455,7 +4455,7 @@ Get a Supplier object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4463,7 +4463,7 @@ Get a Supplier object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4471,7 +4471,7 @@ Get a Supplier object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -4481,7 +4481,7 @@ Get a Supplier object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMSupplier</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4492,7 +4492,7 @@ Get a Supplier object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -4504,7 +4504,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the supplier to get</maml:para>
@@ -4514,7 +4514,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -4525,7 +4525,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -4536,7 +4536,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -4649,7 +4649,7 @@ This is an internal helper function that is used by all public functions</maml:p
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMUriParameter</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>BoundParameter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable</command:parameterValue>
@@ -4657,7 +4657,7 @@ This is an internal helper function that is used by all public functions</maml:p
             <maml:name>System.Collections.Hashtable</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>Exclude</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string[]</command:parameterValue>
@@ -4665,7 +4665,7 @@ This is an internal helper function that is used by all public functions</maml:p
             <maml:name>System.String[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
           <maml:name>NameMap</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable</command:parameterValue>
@@ -4676,7 +4676,7 @@ This is an internal helper function that is used by all public functions</maml:p
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>BoundParameter</maml:name>
         <maml:description>
           <maml:para>The $PSBoundParameters hashtable of the calling function</maml:para>
@@ -4686,7 +4686,7 @@ This is an internal helper function that is used by all public functions</maml:p
           <maml:name>System.Collections.Hashtable</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>Exclude</maml:name>
         <maml:description>
           <maml:para>Names of parameters that are not query string parameters</maml:para>
@@ -4696,7 +4696,7 @@ This is an internal helper function that is used by all public functions</maml:p
           <maml:name>System.String[]</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
         <maml:name>NameMap</maml:name>
         <maml:description>
           <maml:para>Hashtable that maps a PowerShell parameter name to the API parameter name</maml:para>
@@ -4781,7 +4781,7 @@ Gets a Warehouse object.</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-KQMWarehouse</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ModifiedAfter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">datetime</command:parameterValue>
@@ -4789,7 +4789,7 @@ Gets a Warehouse object.</maml:para>
             <maml:name>System.DateTime</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4797,7 +4797,7 @@ Gets a Warehouse object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4805,7 +4805,7 @@ Gets a Warehouse object.</maml:para>
             <maml:name>System.Int32</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -4815,7 +4815,7 @@ Gets a Warehouse object.</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-KQMWarehouse</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Id</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">int</command:parameterValue>
@@ -4826,7 +4826,7 @@ Gets a Warehouse object.</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page</maml:para>
@@ -4838,7 +4838,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="none">
         <maml:name>Id</maml:name>
         <maml:description>
           <maml:para>Defines the id of the warehouse to get</maml:para>
@@ -4848,7 +4848,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ModifiedAfter</maml:name>
         <maml:description>
           <maml:para>Returns only the items that were modified after the defined date</maml:para>
@@ -4859,7 +4859,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.DateTime</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return, the first page is 1</maml:para>
@@ -4870,7 +4870,7 @@ defined by the PageSize parameter (default &amp; maximum 100)</maml:para>
           <maml:name>System.Int32</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return per page</maml:para>
@@ -4987,7 +4987,7 @@ take precedence over the values stored in the configuration file</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Import-KQMModuleSettings</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>KQMConfigPath</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -4995,7 +4995,7 @@ take precedence over the values stored in the configuration file</maml:para>
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>KQMConfigFile</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -5006,7 +5006,7 @@ take precedence over the values stored in the configuration file</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>KQMConfigFile</maml:name>
         <maml:description>
           <maml:para>Define the name of the KQM configuration file</maml:para>
@@ -5018,7 +5018,7 @@ take precedence over the values stored in the configuration file</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>KQMConfigPath</maml:name>
         <maml:description>
           <maml:para>Define the location to store the KQM configuration file</maml:para>
@@ -5105,7 +5105,7 @@ the request could be applied twice</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Invoke-KQMRequest</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Method</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -5113,7 +5113,7 @@ the request could be applied twice</maml:para>
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>ResourceUri</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -5121,7 +5121,7 @@ the request could be applied twice</maml:para>
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
           <maml:name>UriFilter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable</command:parameterValue>
@@ -5129,7 +5129,7 @@ the request could be applied twice</maml:para>
             <maml:name>System.Collections.Hashtable</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
           <maml:name>Headers</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable</command:parameterValue>
@@ -5137,7 +5137,7 @@ the request could be applied twice</maml:para>
             <maml:name>System.Collections.Hashtable</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
           <maml:name>Data</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">Object</command:parameterValue>
@@ -5145,7 +5145,7 @@ the request could be applied twice</maml:para>
             <maml:name>System.Object</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
@@ -5155,7 +5155,7 @@ the request could be applied twice</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from a list endpoint by requesting every page</maml:para>
@@ -5167,7 +5167,7 @@ Ignored for non GET requests</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
         <maml:name>Data</maml:name>
         <maml:description>
           <maml:para>Optional object to send as the JSON request body</maml:para>
@@ -5178,7 +5178,7 @@ Ignored for non GET requests</maml:para>
           <maml:name>System.Object</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
         <maml:name>Headers</maml:name>
         <maml:description>
           <maml:para>Hashtable of additional request headers</maml:para>
@@ -5189,7 +5189,7 @@ Ignored for non GET requests</maml:para>
           <maml:name>System.Collections.Hashtable</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>Method</maml:name>
         <maml:description>
           <maml:para>Defines the type of API method to use</maml:para>
@@ -5201,7 +5201,7 @@ Ignored for non GET requests</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>ResourceUri</maml:name>
         <maml:description>
           <maml:para>Defines the resource uri (url) path to use when creating the API call</maml:para>
@@ -5212,7 +5212,7 @@ Ignored for non GET requests</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
         <maml:name>UriFilter</maml:name>
         <maml:description>
           <maml:para>Hashtable of query string parameters to append to the resource uri</maml:para>
@@ -5285,14 +5285,14 @@ from the global variables</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Remove-KQMAPIKey</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>WhatIf</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Confirm</maml:name>
           <maml:description />
           <dev:type>
@@ -5302,7 +5302,7 @@ from the global variables</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="cf" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="cf">
         <maml:name>Confirm</maml:name>
         <maml:description>
           <maml:para>Prompts you for confirmation before running the cmdlet.</maml:para>
@@ -5311,7 +5311,7 @@ from the global variables</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="wi" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="wi">
         <maml:name>WhatIf</maml:name>
         <maml:description>
           <maml:para>Runs the command in a mode that only reports what would happen without performing the actions.</maml:para>
@@ -5369,14 +5369,14 @@ the global variable</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Remove-KQMBaseURI</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>WhatIf</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Confirm</maml:name>
           <maml:description />
           <dev:type>
@@ -5386,7 +5386,7 @@ the global variable</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="cf" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="cf">
         <maml:name>Confirm</maml:name>
         <maml:description>
           <maml:para>Prompts you for confirmation before running the cmdlet.</maml:para>
@@ -5395,7 +5395,7 @@ the global variable</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="wi" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="wi">
         <maml:name>WhatIf</maml:name>
         <maml:description>
           <maml:para>Runs the command in a mode that only reports what would happen without performing the actions.</maml:para>
@@ -5456,7 +5456,7 @@ By default configuration files are stored in the following location and will be 
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Remove-KQMModuleSettings</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>KQMConfigPath</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -5464,21 +5464,21 @@ By default configuration files are stored in the following location and will be 
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AndVariables</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>WhatIf</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Confirm</maml:name>
           <maml:description />
           <dev:type>
@@ -5488,7 +5488,7 @@ By default configuration files are stored in the following location and will be 
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AndVariables</maml:name>
         <maml:description>
           <maml:para>Define if sensitive KQM variables should be removed as well</maml:para>
@@ -5498,7 +5498,7 @@ By default configuration files are stored in the following location and will be 
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="cf" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="cf">
         <maml:name>Confirm</maml:name>
         <maml:description>
           <maml:para>Prompts you for confirmation before running the cmdlet.</maml:para>
@@ -5507,7 +5507,7 @@ By default configuration files are stored in the following location and will be 
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>KQMConfigPath</maml:name>
         <maml:description>
           <maml:para>Define the location of the KQM configuration folder</maml:para>
@@ -5519,7 +5519,7 @@ By default configuration files are stored in the following location and will be 
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="wi" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="wi">
         <maml:name>WhatIf</maml:name>
         <maml:description>
           <maml:para>Runs the command in a mode that only reports what would happen without performing the actions.</maml:para>
@@ -5602,7 +5602,7 @@ and only requests one item</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Test-KQMAPIKey</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>BaseUri</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -5613,7 +5613,7 @@ and only requests one item</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>BaseUri</maml:name>
         <maml:description>
           <maml:para>Define the base URI for the KQM API connection
