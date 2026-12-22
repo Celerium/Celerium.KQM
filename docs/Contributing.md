@@ -34,7 +34,7 @@ nav_order: 3
 
 * All parameters and variables use **PascalCase**, such as `$ApiKey` & `-PageSize`.
 
-* The public `Get-KQM*` functions are generated from the KQM OpenAPI spec (`docs/KQM-v1.json`) by `build/New-PublicFunctions.ps1`. Do not edit them by hand, change the generator or the spec instead. Use `build/Get-KQMSpec.ps1` to download the latest spec & `build/Compare-KQMSpec.ps1` to see what changed.
+* The public `Get-KQM*` functions are generated from the KQM OpenAPI spec (`docs/KQM-v1.json`) by `build/New-Command.ps1`. Do not edit them by hand, change the generator or the spec instead. Use `build/Get-KQMSpec.ps1` to download the latest spec & `build/Compare-KQMSpec.ps1` to see what changed.
 
 * The KQM API is read-only. The module only has `Get-` functions, and any function the generator creates for another method must support `-WhatIf` & `-Confirm`.
 

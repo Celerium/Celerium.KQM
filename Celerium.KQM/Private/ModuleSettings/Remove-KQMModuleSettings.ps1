@@ -60,14 +60,20 @@ function Remove-KQMModuleSettings {
 
         if (Test-Path -Path $KQMConfigPath) {
 
-            Remove-Item -Path $KQMConfigPath -Recurse -Force -WhatIf:$WhatIfPreference
+            if ($PSCmdlet.ShouldProcess($KQMConfigPath, 'Remove the Celerium.KQM configuration folder')) {
 
-            if ($AndVariables) {
-                Remove-KQMAPIKey
-                Remove-KQMBaseURI
-            }
+                try {
+                    Remove-Item -Path $KQMConfigPath -Recurse -Force -ErrorAction Stop
+                }
+                catch {
+                    Write-Error "The Celerium.KQM configuration folder could not be removed from [ $KQMConfigPath ]: $($_.Exception.Message)"
+                    return
+                }
 
-            if ($WhatIfPreference -eq $false) {
+                if ($AndVariables) {
+                    Remove-KQMAPIKey
+                    Remove-KQMBaseURI
+                }
 
                 if (-not (Test-Path -Path $KQMConfigPath)) {
                     Write-Output "The Celerium.KQM configuration folder has been removed successfully from [ $KQMConfigPath ]"

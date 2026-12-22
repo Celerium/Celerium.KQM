@@ -23,7 +23,7 @@
     so that it is clear what changed in the API
 
     When the specs differ run Get-KQMSpec.ps1 to download the new version & then
-    New-PublicFunctions.ps1 to regenerate the module functions.
+    New-Command.ps1 to regenerate the module functions.
 
     The script works on Windows PowerShell 5.1, PowerShell 7+, Linux, & macOS
 
@@ -234,7 +234,7 @@ try {
 
     if ($IsDifferent) {
 
-        Write-Warning "The local spec [ $LocalPath ] is out of date, [ $($Added.Count) ] added, [ $($Removed.Count) ] removed, & [ $($Changed.Count) ] changed values. Run Get-KQMSpec.ps1 & New-PublicFunctions.ps1"
+        Write-Warning "The local spec [ $LocalPath ] is out of date, [ $($Added.Count) ] added, [ $($Removed.Count) ] removed, & [ $($Changed.Count) ] changed values. Run Get-KQMSpec.ps1 & New-Command.ps1"
 
         $Summary = [System.Collections.Generic.List[string]]::new()
         $Summary.Add("### The local $Product spec is out of date")

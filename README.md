@@ -245,7 +245,7 @@ All parameters & variables in this repository use PascalCase.
 |Script                      |Description                                                                                                       |
 |----------------------------|------------------------------------------------------------------------------------------------------------------|
 |Install-Prerequisites.ps1   |Installs the latest ModuleBuilder, Pester, Microsoft.PowerShell.PlatyPS, & PSScriptAnalyzer                       |
-|New-PublicFunctions.ps1     |Regenerates every public function, the manifest export lists, & `docs/endpoints.csv` from `docs/KQM-v1.json`      |
+|New-Command.ps1     |Regenerates every public function, the manifest export lists, & `docs/endpoints.csv` from `docs/KQM-v1.json`      |
 |Get-KQMSpec.ps1             |Downloads the latest online spec to `docs/{product}-{version}.json`, such as `docs/KQM-v1.json` (a changed spec is first copied to `build/Archive`)|
 |Compare-KQMSpec.ps1         |Compares the local `docs/KQM-v1.json` with the online version & reports the differences (`-FailOnDifference` returns exit code 1)|
 |Invoke-ModuleBuild.ps1      |Builds the module into `build/Celerium.KQM/<version>` (manifest, one .psm1 file, & the OpenAPI spec)             |
@@ -259,7 +259,7 @@ All parameters & variables in this repository use PascalCase.
 ./build/Invoke-PesterTests.ps1 -Version 1.1.0 -BuildTarget built
 ```
 
-**Generator notes:** `New-PublicFunctions.ps1` never deletes anything, public function files that are no longer generated are moved to `build/Archive/<date>` (ignored by git). The output is identical on every run & platform (ordinal sorting, LF line endings, UTF-8 without BOM), the CI workflow fails when the committed files differ from the generated files.
+**Generator notes:** `New-Command.ps1` never deletes anything, public function files that are no longer generated are moved to `build/Archive/<date>` (ignored by git). The output is identical on every run & platform (ordinal sorting, LF line endings, UTF-8 without BOM), the CI workflow fails when the committed files differ from the generated files.
 
 **Keeping the spec current:** the [api-spec workflow](https://github.com/Celerium/Celerium.KQM/blob/main/.github/workflows/api-spec.yml) checks every week that `docs/KQM-v1.json` still matches the online spec and opens or refreshes an issue or pull request when it does not. To update by hand:
 
@@ -269,7 +269,7 @@ All parameters & variables in this repository use PascalCase.
 
 # Download the latest spec & regenerate the public functions, manifest, & endpoints.csv
 ./build/Get-KQMSpec.ps1
-./build/New-PublicFunctions.ps1
+./build/New-Command.ps1
 ```
 
 **Live tests** make real, read-only GET requests against your KQM account. They are excluded unless the `KQM_API_KEY` environment variable is set and the `Live` tag is included. The live tests make at most 15 requests, spaced 500 ms apart, and only check the shape of the data:

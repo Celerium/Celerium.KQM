@@ -28,7 +28,7 @@
 
     The same spec is also published at https://api.dattocommerce.com/docs/v1/swagger.json
 
-    After downloading a new spec run New-PublicFunctions.ps1 to regenerate the module functions.
+    After downloading a new spec run New-Command.ps1 to regenerate the module functions.
 
     The script works on Windows PowerShell 5.1, PowerShell 7+, Linux, & macOS
 

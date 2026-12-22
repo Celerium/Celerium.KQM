@@ -233,17 +233,13 @@ Describe "Testing the [ $BuildTarget ] version of [ $ModuleName ] with [ $Pester
 
     Context "[ $ModuleName.psd1 ] module import test" {
 
-        It "Module contains only PowerShell files (& the OpenAPI spec when built)" {
-            $Allowed = switch ($BuildTarget) {
-                'built'     { @('.ps1', '.psm1', '.psd1', '.json') }
-                'notBuilt'  { @('.ps1', '.psm1', '.psd1') }
-            }
-            $Unexpected = @($ModuleFiles | Where-Object { $_.Extension -notin $Allowed } | ForEach-Object { $_.Name })
-            $Unexpected | Should -BeNullOrEmpty
+        It "Module contains only PowerShell files" {
+            # The API spec stays in the docs folder, the built module does not contain it
+            ($ModuleFiles | Group-Object Extension).Name | ForEach-Object { $_ | Should -BeIn @('.ps1', '.psm1', '.psd1') }
         }
 
-        It "The built module contains the OpenAPI spec" -Skip:($BuildTarget -ne 'built') {
-            @($ModuleFiles | Where-Object { $_.Name -like 'KQM-*.json' }).Count | Should -Be 1
+        It "Built module is self-contained (one psd1 & one psm1)" -Skip:($BuildTarget -ne 'built') {
+            @($ModuleFiles).Count | Should -Be 2
         }
 
         It "Module files exist" {

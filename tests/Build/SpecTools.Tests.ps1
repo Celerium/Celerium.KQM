@@ -119,7 +119,7 @@ Describe "Testing the build scripts of [ $ModuleName ] with [ $PesterTestName ]"
     Context "The spec tools" {
 
         It "Includes the spec & build scripts" {
-            foreach ($Name in 'Get-KQMSpec.ps1', 'Compare-KQMSpec.ps1', 'New-PublicFunctions.ps1', 'Invoke-PesterTests.ps1', 'Invoke-ModuleBuild.ps1') {
+            foreach ($Name in 'Get-KQMSpec.ps1', 'Compare-KQMSpec.ps1', 'New-Command.ps1', 'Invoke-PesterTests.ps1', 'Invoke-ModuleBuild.ps1') {
                 Join-Path -Path $BuildPath -ChildPath $Name | Should -Exist
             }
         }
@@ -201,14 +201,14 @@ Describe "Testing the public function generator of [ $ModuleName ] with [ $Peste
         $Copy = Join-Path -Path $TestDrive -ChildPath 'Generator'
         foreach ($Folder in 'build', 'docs') { New-Item -Path (Join-Path -Path $Copy -ChildPath $Folder) -ItemType Directory -Force > $null }
         Copy-Item -Path (Join-Path -Path $RootPath -ChildPath $ModuleName) -Destination $Copy -Recurse
-        Copy-Item -Path (Join-Path -Path $BuildPath -ChildPath 'New-PublicFunctions.ps1') -Destination (Join-Path -Path $Copy -ChildPath 'build')
+        Copy-Item -Path (Join-Path -Path $BuildPath -ChildPath 'New-Command.ps1') -Destination (Join-Path -Path $Copy -ChildPath 'build')
         Copy-Item -Path $SpecPath, $CsvPath -Destination (Join-Path -Path $Copy -ChildPath 'docs')
 
         $Stale = Join-Path -Path $Copy -ChildPath "$ModuleName/Public/Old/Get-KQMOldThing.ps1"
         New-Item -Path (Split-Path -Path $Stale -Parent) -ItemType Directory -Force > $null
         Set-Content -Path $Stale -Value 'function Get-KQMOldThing {}'
 
-        $Script = Join-Path -Path $Copy -ChildPath 'build/New-PublicFunctions.ps1'
+        $Script = Join-Path -Path $Copy -ChildPath 'build/New-Command.ps1'
         & $Pwsh.Source -NoProfile -NonInteractive -File $Script *> $null
         $LASTEXITCODE | Should -Be 0
 
@@ -225,7 +225,7 @@ Describe "Testing the public function generator of [ $ModuleName ] with [ $Peste
         $Generated  = @(& $Hash $Copy)
         $Committed  = @(& $Hash $RootPath)
 
-        $Generated | Should -Be $Committed -Because 'run ./build/New-PublicFunctions.ps1 & keep the generated files'
+        $Generated | Should -Be $Committed -Because 'run ./build/New-Command.ps1 & keep the generated files'
     }
 
     It "The generated functions keep the debug variable out of -WhatIf" {

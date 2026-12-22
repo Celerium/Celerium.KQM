@@ -1,4 +1,4 @@
-name: API spec
+name: APISpec
 
 # Compares docs/KQM-v1.json with the online Kaseya Quote Manager OpenAPI spec every week.
 # When they differ the latest spec is downloaded, the public functions are regenerated, & a pull request is opened.
@@ -36,7 +36,7 @@ jobs:
         if: steps.compare.outputs.different == 'true'
         run: |
           ./build/Get-KQMSpec.ps1
-          ./build/New-PublicFunctions.ps1
+          ./build/New-Command.ps1
 
       - name: Open a pull request
         if: steps.compare.outputs.different == 'true'
@@ -48,8 +48,8 @@ jobs:
           body: |
             The online Kaseya Quote Manager OpenAPI spec differs from `docs/KQM-v1.json`.
 
-            This pull request was created by the `API spec` workflow. It contains the latest spec
-            (`build/Get-KQMSpec.ps1`) & the regenerated public functions (`build/New-PublicFunctions.ps1`).
+            This pull request was created by the `APISpec` workflow. It contains the latest spec
+            (`build/Get-KQMSpec.ps1`) & the regenerated public functions (`build/New-Command.ps1`).
             Review the new or changed endpoints, update the tests & README when needed, & bump the module version.
           add-paths: |
             docs/KQM-*.json
