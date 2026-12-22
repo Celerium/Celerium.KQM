@@ -257,7 +257,7 @@ All parameters & variables in this repository use PascalCase.
 |New-Command.ps1     |Regenerates every public function, the manifest export lists, & `docs/endpoints.csv` from `docs/KQM-v1.json`      |
 |Get-KQMSpec.ps1             |Downloads the latest online spec to `docs/{product}-{version}.json`, such as `docs/KQM-v1.json` (a changed spec is first copied to `build/Archive`)|
 |Compare-KQMSpec.ps1         |Compares the local `docs/KQM-v1.json` with the online version & reports the differences (`-FailOnDifference` returns exit code 1)|
-|Invoke-ModuleBuild.ps1      |Builds the module into `build/Celerium.KQM/<version>` (manifest, one .psm1 file, & the OpenAPI spec)             |
+|Invoke-ModuleBuild.ps1      |Builds the module into `build/Celerium.KQM/<version>` (the manifest & a single `.psm1`, not committed)           |
 |Invoke-PesterTests.ps1      |Runs the Pester tests against the source or built module                                                          |
 |Invoke-HelpContent.ps1      |Regenerates the GitHub pages documentation in `docs`                                                              |
 |Publish-CeleriumModule.ps1  |Publishes the built module to the PowerShell Gallery                                                              |
