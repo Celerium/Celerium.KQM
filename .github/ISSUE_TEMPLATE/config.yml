@@ -1,11 +1,14 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Project documentation
+  - name: 📖 Project documentation
     url: https://celerium.github.io/Celerium.KQM/
-    about: Browse the project's guides and reference documentation
-  - name: Vendor documentation
-    url: https://api.kaseyaquotemanager.com/docs/index.html
-    about: Browse the vendor's API documentation
-  - name: Website
+    about: Guides & the help for every command of Celerium.KQM
+  - name: 🔌 K
+    url: a
+    about: The documentation of the API or tool that Celerium.KQM uses
+  - name: 🔌 h
+    url: t
+    about: The documentation of the API or tool that Celerium.KQM uses
+  - name: 🌐 Celerium website
     url: https://celerium.org
-    about: Check my website
+    about: More PowerShell modules & projects by Celerium
