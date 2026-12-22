@@ -6,5 +6,5 @@ TestResults.xml
 .env
 *.secret
 
-# Files moved aside by the build scripts
+# Files moved aside by the build scripts (git history keeps the originals)
 build/Archive/
