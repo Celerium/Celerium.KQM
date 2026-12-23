@@ -22,12 +22,13 @@ Get a list of customers / Get a customer
 
 ```
 Get-KQMCustomer [-ModifiedAfter <datetime>] [-Page <int>] [-PageSize <int>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMCustomer [-Id] <int>
+Get-KQMCustomer [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

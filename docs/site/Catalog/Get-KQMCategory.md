@@ -21,13 +21,13 @@ Get a list of categories / Get a category
 ### List (Default)
 
 ```
-Get-KQMCategory
+Get-KQMCategory [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMCategory [-Id] <int>
+Get-KQMCategory [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,13 +22,13 @@ Get a list of customer addresses / Get a customer address
 
 ```
 Get-KQMCustomerAddress [-CustomerId <int>] [-ModifiedAfter <datetime>] [-Page <int>]
- [-PageSize <int>] [-AllResults]
+ [-PageSize <int>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMCustomerAddress [-Id] <int>
+Get-KQMCustomerAddress [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

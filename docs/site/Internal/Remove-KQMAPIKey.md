@@ -21,7 +21,7 @@ Removes the API key from the global variables
 ### Destroy (Default)
 
 ```
-Remove-KQMAPIKey [-WhatIf] [-Confirm]
+Remove-KQMAPIKey [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

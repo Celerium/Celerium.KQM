@@ -22,13 +22,13 @@ Get a list of quotes / Get a quote
 
 ```
 Get-KQMQuote [-ModifiedAfter <datetime>] [-Page <int>] [-PageSize <int>] [-QuoteNumber <string>]
- [-AllResults]
+ [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMQuote [-Id] <int>
+Get-KQMQuote [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

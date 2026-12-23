@@ -21,13 +21,13 @@ Get a list of employees / Get an employee
 ### List (Default)
 
 ```
-Get-KQMEmployee [-Page <int>] [-PageSize <int>] [-AllResults]
+Get-KQMEmployee [-Page <int>] [-PageSize <int>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMEmployee [-Id] <int>
+Get-KQMEmployee [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Exports the KQM BaseURI, API, & JSON configuration information to file
 
 ```
 Export-KQMModuleSettings [[-KQMConfigPath] <string>] [[-KQMConfigFile] <string>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

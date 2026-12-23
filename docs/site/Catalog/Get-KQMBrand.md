@@ -22,12 +22,13 @@ Get a list of brands / Get a brand
 
 ```
 Get-KQMBrand [-ModifiedAfter <datetime>] [-Page <int>] [-PageSize <int>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMBrand [-Id] <int>
+Get-KQMBrand [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Converts uri filter parameters into a query string
 ### __AllParameterSets
 
 ```
-ConvertTo-KQMQueryString [[-UriFilter] <hashtable>]
+ConvertTo-KQMQueryString [[-UriFilter] <hashtable>] [<CommonParameters>]
 ```
 
 ## ALIASES

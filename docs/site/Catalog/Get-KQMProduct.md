@@ -22,13 +22,13 @@ Get a list of products / Get a product
 
 ```
 Get-KQMProduct [-ManufacturerPartNumber <string>] [-ModifiedAfter <datetime>] [-Page <int>]
- [-PageSize <int>] [-AllResults]
+ [-PageSize <int>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMProduct [-Id] <int>
+Get-KQMProduct [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

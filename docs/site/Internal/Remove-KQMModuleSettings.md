@@ -22,6 +22,7 @@ Removes the stored KQM configuration folder
 
 ```
 Remove-KQMModuleSettings [[-KQMConfigPath] <string>] [-AndVariables] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

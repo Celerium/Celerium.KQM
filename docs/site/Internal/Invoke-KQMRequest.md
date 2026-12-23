@@ -22,7 +22,7 @@ Makes an API request to Kaseya Quote Manager (KQM)
 
 ```
 Invoke-KQMRequest [[-Method] <string>] [-ResourceUri] <string> [[-UriFilter] <hashtable>]
- [[-Headers] <hashtable>] [[-Data] <Object>] [-AllResults]
+ [[-Headers] <hashtable>] [[-Data] <Object>] [-AllResults] [<CommonParameters>]
 ```
 
 ## ALIASES

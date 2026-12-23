@@ -21,7 +21,7 @@ Sets the base URI for the KQM API connection
 ### CustomUri (Default)
 
 ```
-Add-KQMBaseURI [[-BaseUri] <string>]
+Add-KQMBaseURI [[-BaseUri] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

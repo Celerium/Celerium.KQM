@@ -22,12 +22,13 @@ Get a list of suppliers / Get a supplier
 
 ```
 Get-KQMSupplier [-ModifiedAfter <datetime>] [-Page <int>] [-PageSize <int>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMSupplier [-Id] <int>
+Get-KQMSupplier [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

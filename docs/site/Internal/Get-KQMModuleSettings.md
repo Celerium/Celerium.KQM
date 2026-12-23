@@ -22,6 +22,7 @@ Gets the saved KQM configuration settings
 
 ```
 Get-KQMModuleSettings [[-KQMConfigPath] <string>] [[-KQMConfigFile] <string>] [-OpenConfigFile]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

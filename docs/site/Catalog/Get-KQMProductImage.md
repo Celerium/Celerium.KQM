@@ -22,6 +22,7 @@ Get a list of products images
 
 ```
 Get-KQMProductImage [[-Page] <int>] [[-PageSize] <int>] [[-ProductId] <int>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,13 +22,13 @@ Get a list of purchase order lines / Get a purchase order line
 
 ```
 Get-KQMPurchaseOrderLine [-ModifiedAfter <datetime>] [-Page <int>] [-PageSize <int>]
- [-PurchaseOrderId <int>] [-AllResults]
+ [-PurchaseOrderId <int>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMPurchaseOrderLine [-Id] <int>
+Get-KQMPurchaseOrderLine [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

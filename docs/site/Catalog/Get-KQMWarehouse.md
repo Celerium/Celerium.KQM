@@ -22,12 +22,13 @@ Get a list of warehouses / Get a warehouse
 
 ```
 Get-KQMWarehouse [-ModifiedAfter <datetime>] [-Page <int>] [-PageSize <int>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMWarehouse [-Id] <int>
+Get-KQMWarehouse [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

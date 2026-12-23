@@ -21,7 +21,7 @@ Shows the KQM base URI
 ### Index (Default)
 
 ```
-Get-KQMBaseURI [-AndApiUri]
+Get-KQMBaseURI [-AndApiUri] [<CommonParameters>]
 ```
 
 ## ALIASES

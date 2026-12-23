@@ -22,13 +22,13 @@ Get a list of sales order lines / Get a sales order line
 
 ```
 Get-KQMSalesOrderLine [-ModifiedAfter <datetime>] [-Page <int>] [-PageSize <int>]
- [-SalesOrderId <int>] [-AllResults]
+ [-SalesOrderId <int>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMSalesOrderLine [-Id] <int>
+Get-KQMSalesOrderLine [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

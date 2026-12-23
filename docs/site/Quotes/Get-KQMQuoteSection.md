@@ -22,12 +22,13 @@ Get a list of quote sections / Get a quote section
 
 ```
 Get-KQMQuoteSection [-Page <int>] [-PageSize <int>] [-QuoteId <int>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMQuoteSection [-Id] <int>
+Get-KQMQuoteSection [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,13 +22,13 @@ Get a list of purchase order costs / Get a purchase order cost
 
 ```
 Get-KQMPurchaseOrderCost [-ModifiedAfter <datetime>] [-Page <int>] [-PageSize <int>]
- [-PurchaseOrderId <int>] [-AllResults]
+ [-PurchaseOrderId <int>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMPurchaseOrderCost [-Id] <int>
+Get-KQMPurchaseOrderCost [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

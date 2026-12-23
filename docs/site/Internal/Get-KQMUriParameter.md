@@ -22,6 +22,7 @@ Gets the query string parameters from a public function
 
 ```
 Get-KQMUriParameter [-BoundParameter] <hashtable> [[-Exclude] <string[]>] [[-NameMap] <hashtable>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

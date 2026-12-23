@@ -22,13 +22,13 @@ Get a list of contacts / Get a contact
 
 ```
 Get-KQMContact [-CustomerId <int>] [-ModifiedAfter <datetime>] [-Page <int>] [-PageSize <int>]
- [-AllResults]
+ [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMContact [-Id] <int>
+Get-KQMContact [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

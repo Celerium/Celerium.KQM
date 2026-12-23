@@ -21,13 +21,13 @@ Sets your API key used to authenticate all API calls
 ### AsPlainText (Default)
 
 ```
-Add-KQMAPIKey [-ApiKey <string>]
+Add-KQMAPIKey [-ApiKey <string>] [<CommonParameters>]
 ```
 
 ### AsSecureString
 
 ```
-Add-KQMAPIKey -ApiKeySecureString <securestring>
+Add-KQMAPIKey -ApiKeySecureString <securestring> [<CommonParameters>]
 ```
 
 ## ALIASES

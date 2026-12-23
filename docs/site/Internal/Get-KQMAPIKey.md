@@ -21,7 +21,7 @@ Gets the KQM API key
 ### Index (Default)
 
 ```
-Get-KQMAPIKey [-AsPlainText]
+Get-KQMAPIKey [-AsPlainText] [<CommonParameters>]
 ```
 
 ## ALIASES

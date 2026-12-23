@@ -21,7 +21,7 @@ Test the KQM API key
 ### Test (Default)
 
 ```
-Test-KQMAPIKey [[-BaseUri] <string>]
+Test-KQMAPIKey [[-BaseUri] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

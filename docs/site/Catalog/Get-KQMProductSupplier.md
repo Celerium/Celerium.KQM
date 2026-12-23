@@ -22,13 +22,13 @@ Get a list of product suppliers / Get a product supplier
 
 ```
 Get-KQMProductSupplier [-ModifiedAfter <datetime>] [-Page <int>] [-PageSize <int>]
- [-ProductId <int>] [-AllResults]
+ [-ProductId <int>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMProductSupplier [-Id] <int>
+Get-KQMProductSupplier [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

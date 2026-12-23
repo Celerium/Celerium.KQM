@@ -21,7 +21,7 @@ Removes the KQM base URI global variable
 ### Destroy (Default)
 
 ```
-Remove-KQMBaseURI [-WhatIf] [-Confirm]
+Remove-KQMBaseURI [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

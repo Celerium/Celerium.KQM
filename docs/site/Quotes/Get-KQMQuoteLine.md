@@ -22,12 +22,13 @@ Get a list of quote lines / Get a quote line
 
 ```
 Get-KQMQuoteLine [-Page <int>] [-PageSize <int>] [-QuoteSectionId <int>] [-AllResults]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMQuoteLine [-Id] <int>
+Get-KQMQuoteLine [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,13 +22,13 @@ Get a list of sales order payments / Get a sales order payment
 
 ```
 Get-KQMSalesOrderPayment [-ModifiedAfter <datetime>] [-Page <int>] [-PageSize <int>]
- [-SalesOrderId <int>] [-AllResults]
+ [-SalesOrderId <int>] [-AllResults] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-KQMSalesOrderPayment [-Id] <int>
+Get-KQMSalesOrderPayment [-Id] <int> [<CommonParameters>]
 ```
 
 ## ALIASES

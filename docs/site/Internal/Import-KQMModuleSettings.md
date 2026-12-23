@@ -22,6 +22,7 @@ Imports the KQM BaseURI, API, & JSON configuration information to the current se
 
 ```
 Import-KQMModuleSettings [[-KQMConfigPath] <string>] [[-KQMConfigFile] <string>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
